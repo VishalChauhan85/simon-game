@@ -1,0 +1,54 @@
+*{
+    text-align: center;
+}
+.box{
+    height: 175px;
+    width:175px;
+    border-radius: 4px;
+    margin:10px;
+    justify-content: center;
+    align-items: center;
+}
+.outer{
+    height: 575px;
+    width: 575px;
+    border-radius:50%;
+    margin:auto;
+    border:1px black solid;
+    background-color: rgb(38, 221, 38);
+}
+.inner{
+    display: flex;
+    justify-content: center;
+    margin:auto;
+    height: 300px;
+}
+.upperdiv{
+    height:200px;
+    margin-top: 90px;
+}
+.upperleft{
+    background-color: blue;
+    border: 1px blue solid;
+}
+.upperright{
+    background-color: aqua;
+    border: 1px aqua solid;
+}
+.lowerleft{
+    background-color: orange;
+    border: 1px orange solid;
+}
+.lowerright{
+    background-color: yellow;
+    border: 1px yellow solid;
+}
+.box p{
+    margin-top:78.3px;
+}
+.flash{
+    background-color: white;
+}
+.gameflash{
+    background-color: rgba(208, 207, 207, 0.744);
+}
